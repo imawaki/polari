@@ -1,0 +1,14 @@
+{
+  "s3Endpoint": "https://s3.example-customer.test",
+  "s3Region": "ap-northeast-1",
+  "s3Bucket": "meter-archive",
+  "s3AccessKey": "REPLACE_IN_MDM",
+  "s3SecretKey": "REPLACE_IN_MDM",
+  "s3Prefix": "polari",
+  "s3UsePathStyle": true,
+  "siteName": "North plant",
+  "meterName": "Main kWh",
+  "deviceId": "iphone-north-01",
+  "captureIntervalSeconds": 60,
+  "uploadIntervalSeconds": 3600
+}

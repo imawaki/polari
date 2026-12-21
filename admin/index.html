@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polari admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="title">Polari admin</h1>
+    <p id="subtitle">Reading results are listed from catalog files. Images open only when selected.</p>
+    <button id="lang" type="button">日本語</button>
+  </header>
+  <form id="config">
+    <label>Endpoint <input name="endpoint" value="http://127.0.0.1:9000" /></label>
+    <label>Region <input name="region" value="us-east-1" /></label>
+    <label>Bucket <input name="bucket" value="meters" /></label>
+    <label>Access key <input name="accessKey" value="local" /></label>
+    <label>Secret key <input name="secretKey" type="password" value="local" /></label>
+    <label>Prefix <input name="prefix" value="polari" /></label>
+    <label><input name="pathStyle" type="checkbox" checked /> Path-style</label>
+    <button type="submit" id="load">Load readings</button>
+  </form>
+  <p id="status"></p>
+  <table>
+    <thead>
+      <tr>
+        <th data-i18n="time">Time</th>
+        <th data-i18n="site">Site</th>
+        <th data-i18n="meter">Meter</th>
+        <th data-i18n="device">Device</th>
+        <th data-i18n="values">Values</th>
+        <th data-i18n="confidence">Confidence</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <dialog id="viewer">
+    <img id="photo" alt="Selected meter capture" />
+    <pre id="meta"></pre>
+    <button id="close" type="button">Close</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

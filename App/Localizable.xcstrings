@@ -1,0 +1,168 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "capture.latest" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Latest readings" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最新の読み取り" } }
+      }
+    },
+    "capture.live" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "LIVE" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ライブ" } }
+      }
+    },
+    "capture.pending" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pending uploads: %d" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "未送信: %d" } }
+      }
+    },
+    "capture.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Meter capture" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "計器撮影" } }
+      }
+    },
+    "capture.upload_now" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Upload now" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "今すぐ送信" } }
+      }
+    },
+    "capture.waiting" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Waiting for the first capture." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最初の撮影を待っています。" } }
+      }
+    },
+    "config.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This phone is waiting for MDM managed app configuration. Storage keys are not entered on the device." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この端末は MDM の管理対象アプリ設定を待っています。保存先のキーは端末では入力しません。" } }
+      }
+    },
+    "config.keys" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "s3Endpoint, s3Bucket, s3AccessKey, s3SecretKey, siteName, meterName, deviceId, captureIntervalSeconds, uploadIntervalSeconds" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "s3Endpoint, s3Bucket, s3AccessKey, s3SecretKey, siteName, meterName, deviceId, captureIntervalSeconds, uploadIntervalSeconds" } }
+      }
+    },
+    "config.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Managed configuration required" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "管理対象の設定が必要です" } }
+      }
+    },
+    "moved.action" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Set up again" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再設定する" } }
+      }
+    },
+    "moved.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "The phone or the meter view changed. Mark the capture regions again before unattended reading continues." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "端末または計器の見え方が変わりました。無人撮影を続ける前に、撮影範囲を設定し直してください。" } }
+      }
+    },
+    "moved.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Setup required" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再設定が必要です" } }
+      }
+    },
+    "setup.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Drag to mark each digit display. Settings stay after reboot. If the phone is moved, set them again." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "数字の表示ごとに範囲をドラッグして指定します。設定は再起動後も残ります。端末を動かした場合は再設定します。" } }
+      }
+    },
+    "setup.clear" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clear" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "消去" } }
+      }
+    },
+    "setup.kind" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Display type" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "表示の種類" } }
+      }
+    },
+    "setup.kind.auto" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Auto" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "自動" } }
+      }
+    },
+    "setup.kind.lcd" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "LCD" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "液晶" } }
+      }
+    },
+    "setup.kind.seven" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "7-segment" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "7セグメント" } }
+      }
+    },
+    "setup.sample" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Use sample regions" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サンプル範囲を使う" } }
+      }
+    },
+    "setup.save" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save setup" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定を保存" } }
+      }
+    },
+    "setup.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "On-site setup" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現場セットアップ" } }
+      }
+    },
+    "setup.waiting_camera" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Waiting for camera" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カメラを待っています" } }
+      }
+    },
+    "status.camera_unavailable" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Camera frame is not available yet." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カメラ画像をまだ取得できません。" } }
+      }
+    },
+    "status.captured" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Captured and stored on device." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "撮影し、端末に保存しました。" } }
+      }
+    },
+    "status.upload_idle" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No files waiting." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "送信待ちはありません。" } }
+      }
+    },
+    "status.upload_kept" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Upload failed. Files stay on the phone until success." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "送信に失敗しました。成功するまで端末に残します。" } }
+      }
+    },
+    "status.upload_ok" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Upload succeeded." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "送信に成功しました。" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

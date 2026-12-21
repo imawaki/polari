@@ -1,0 +1,12 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; color: #102018; background: #f4f7f5; }
+body { margin: 24px; }
+header { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin: 16px 0; }
+label { display: flex; flex-direction: column; font-size: 13px; gap: 4px; }
+input, button { font: inherit; padding: 8px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border-bottom: 1px solid #d5ddd8; padding: 8px; text-align: left; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: #e7f3ec; }
+dialog { width: min(900px, 92vw); }
+dialog img { max-width: 100%; background: #111; }
