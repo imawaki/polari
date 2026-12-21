@@ -1,0 +1,18 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSCameraUsageDescription" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Polari uses the camera to capture meter displays for unattended reading." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "無人で計器を読み取るため、カメラで表示を撮影します。" } }
+      }
+    },
+    "NSMotionUsageDescription" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Polari uses motion data to detect when the phone has been moved and setup must be repeated." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "端末が動いて再設定が必要になったことを検知するために、モーション情報を使います。" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
